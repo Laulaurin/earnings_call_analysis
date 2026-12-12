@@ -54,7 +54,7 @@ The project will follow a structured analytical approach:
 ## Repository Structure
 
 ```text
-earnings_call_nlp/
+earnings_call_analysis/
 │
 ├── data/
 │   ├── raw/                 # Original transcripts and financial data
