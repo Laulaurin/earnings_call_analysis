@@ -1,0 +1,9 @@
+# CSV analysis data files
+data/ALL_COMPANIES_earnings_presentations.csv
+data/ALL_COMPANIES_earnings_presentations.parquet
+
+data/csv_analysis/column_analysis.csv
+data/csv_analysis/longest_quarterly_periods.csv
+data/csv_analysis/ticker_analysis.csv
+data/csv_analysis/weekly_ticker_analysis.csv
+data/csv_analysis/yearly_ticker_analysis.csv
