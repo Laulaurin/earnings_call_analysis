@@ -1,1 +1,3 @@
 pip install datasets pandas pyarrow
+pip install scikit-learn pandas numpy
+pip install vaderSentiment

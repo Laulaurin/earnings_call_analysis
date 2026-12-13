@@ -56,18 +56,7 @@ The project will follow a structured analytical approach:
 ```text
 earnings_call_analysis/
 │
-├── data/
-│   ├── raw/                 # Original transcripts and financial data
-│   ├── processed/           # Cleaned and structured datasets
-│   └── external/            # Additional data sources
-│
-├── notebooks/
-│   ├── 01_data_exploration.ipynb
-│   ├── 02_preprocessing.ipynb
-│   ├── 03_sentiment_analysis.ipynb
-│   ├── 04_uncertainty_analysis.ipynb
-│   ├── 05_semantic_analysis.ipynb
-│   └── 06_financial_integration.ipynb
+├── data/                    # Cleaned and Original transcripts and financial data
 │
 ├── src/
 │   ├── data_collection.py
